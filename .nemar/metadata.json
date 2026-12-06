@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Gabriella Tamburro": {},
+    "dbsphd@gmail.com": {},
+    "silvia.comani@fastwebnet.it": {},
+    "jens.haueisen@tu-ilmenau.de": {},
+    "patrique.fiedler@tu-ilmenau.de": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.5537338.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001229",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001229",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Myogenic Artifact Dry EEG Datasets",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "205 MB (19 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Dry-electrode EEG recordings from 9 participants containing myogenic (jaw) artifacts, originally collected to train and test a support vector machine (SVM) classifier for artifact detection. The data are unprocessed raw recordings sampled at 1024 Hz, with channel locations and data characteristics, converted from EEGLAB structures to BIDS with BrainVision files.",
+  "methods_description": "Raw EEG was stored as EEGLAB EEG structures (data, srate, chanlocs, event) in the upstream release. These were converted to BrainVision float32 files at 1024 Hz with no filtering, resampling, or re-referencing. Channel names came from EEG.chanlocs.labels, and the unit is microvolts.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "dry electrodes"
+    },
+    {
+      "term": "myogenic artifact"
+    },
+    {
+      "term": "jaw clenching"
+    },
+    {
+      "term": "artifact detection"
+    },
+    {
+      "term": "Support Vector Machine",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D060388"
+    }
+  ],
+  "source_hash": "bd3927a0d830eef03948d19999c419154008fa6b94f76a611aa07354f96051f2"
+}
