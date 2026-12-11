@@ -1,46 +1,32 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Myogenic Artifact Dry EEG Datasets",
-  "description": "Dry-electrode EEG recordings from nine participants containing myogenic (jaw muscle) artifacts, supplied as raw, unprocessed data with channel locations and recording characteristics. According to the upstream record, the recordings were used to train and test an SVM classifier for physiological artifact detection. The associated publication (Tamburro et al., 2018, PeerJ) describes an ICA-based method for automatic removal of physiological artifacts from EEG. This release is a BIDS conversion of the original figshare deposit, with data sampled at 1024 Hz.",
-  "methods_description": "Raw EEG was stored as EEGLAB structures (data, srate, chanlocs, event) and converted to BrainVision float32 files. Sampling rate was 1024 Hz and the unit was microvolts. No filtering, resampling or re-referencing was applied during conversion.",
+  "description": "This dataset contains dry-electrode EEG recordings from 9 participants that include myogenic (jaw) artifacts. The recordings were originally used to train and test an SVM classifier for automatic identification and removal of physiological artifacts. Data were sampled at 1024 Hz and converted to BIDS-EEG in BrainVision format from the original EEGLAB structures.",
+  "methods_description": "Raw, unprocessed EEG was recorded with dry electrodes at 1024 Hz and stored as EEGLAB structures containing data, channel locations and sampling rate. For this release the files were converted to BrainVision IEEE float32 format without filtering, resampling or re-referencing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "authors": [
-    "Gabriella Tamburro",
-    "David B. Stone",
-    "Silvia Comani",
-    "Jens Haueisen",
-    "Patrique Fiedler"
-  ],
   "keywords": [
     {
       "term": "Electroencephalography",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "dry EEG"
+      "term": "dry electrodes"
     },
     {
-      "term": "myogenic artifact"
+      "term": "myogenic artifacts"
     },
     {
-      "term": "muscle artifact"
+      "term": "jaw clenching"
     },
     {
       "term": "artifact removal"
     },
     {
-      "term": "SVM classifier"
-    },
-    {
-      "term": "independent component analysis"
-    },
-    {
-      "term": "physiological artifacts"
-    },
-    {
-      "term": "electromyography"
+      "term": "SVM classification"
     }
   ],
   "related_identifiers": [
@@ -62,7 +48,7 @@
     {
       "identifier": "10.7717/peerj.4380",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -83,5 +69,12 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "82863bb435cefb995744312ecdb1be9eca09bb759c46e027a550c489f70c7c3e"
+  "authors": {
+    "Gabriella Tamburro": {},
+    "David B. Stone": {},
+    "Silvia Comani": {},
+    "Jens Haueisen": {},
+    "Patrique Fiedler": {}
+  },
+  "source_hash": "bb285440740f8fac66408433bb68f39cc10c50a27a55a0afa35f35d0bb3ed499"
 }
