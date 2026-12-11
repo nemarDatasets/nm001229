@@ -2,16 +2,20 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Myogenic Artifact Dry EEG Datasets",
-  "description": "This dataset contains dry-electrode EEG recordings from 9 participants that include myogenic (jaw) artifacts. The recordings were originally used to train and test an SVM classifier for automatic identification and removal of physiological artifacts. Data were sampled at 1024 Hz and converted to BIDS-EEG in BrainVision format from the original EEGLAB structures.",
-  "methods_description": "Raw, unprocessed EEG was recorded with dry electrodes at 1024 Hz and stored as EEGLAB structures containing data, channel locations and sampling rate. For this release the files were converted to BrainVision IEEE float32 format without filtering, resampling or re-referencing.",
+  "description": "Dry-electrode EEG recordings containing myogenic (jaw) artifacts from 9 participants, sampled at 1024 Hz. The data were originally collected to train and test a support vector machine classifier for identifying physiological artifacts. This BIDS release converts the original EEGLAB structures to BrainVision format, retaining raw data and channel information.",
+  "methods_description": "Raw EEGLAB EEG structures (data, srate, chanlocs, event) were converted to BrainVision files (IEEE float32) with no filtering, resampling, or re-referencing. Sampling rate was 1024 Hz and channel names were taken from the EEG.chanlocs labels. Recordings contain myogenic artifacts from jaw activity.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
+  "authors": {
+    "Gabriella Tamburro": {},
+    "David B. Stone": {},
+    "Silvia Comani": {},
+    "Jens Haueisen": {},
+    "Patrique Fiedler": {}
+  },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
       "term": "dry electrodes"
@@ -20,13 +24,13 @@
       "term": "myogenic artifacts"
     },
     {
-      "term": "jaw clenching"
+      "term": "jaw muscle artifact"
     },
     {
       "term": "artifact removal"
     },
     {
-      "term": "SVM classification"
+      "term": "support vector machine"
     }
   ],
   "related_identifiers": [
@@ -69,12 +73,5 @@
     ".vmrk",
     ".yml"
   ],
-  "authors": {
-    "Gabriella Tamburro": {},
-    "David B. Stone": {},
-    "Silvia Comani": {},
-    "Jens Haueisen": {},
-    "Patrique Fiedler": {}
-  },
-  "source_hash": "bb285440740f8fac66408433bb68f39cc10c50a27a55a0afa35f35d0bb3ed499"
+  "source_hash": "6e169911bd3706726bc97646901d99b195b972a881d091d8dcef201361e4314a"
 }
