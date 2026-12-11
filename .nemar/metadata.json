@@ -6,16 +6,13 @@
   "methods_description": "Raw EEG was stored as EEGLAB structures (data, srate, chanlocs, event) and converted to BrainVision float32 files. Sampling rate was 1024 Hz and the unit was microvolts. No filtering, resampling or re-referencing was applied during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "authors": {
-    "Gabriella Tamburro": {},
-    "dbsphd@gmail.com": {},
-    "silvia.comani@fastwebnet.it": {},
-    "jens.haueisen@tu-ilmenau.de": {},
-    "patrique.fiedler@tu-ilmenau.de": {},
-    "Silvia Comani": {},
-    "Jens Haueisen": {},
-    "Patrique Fiedler": {}
-  },
+  "authors": [
+    "Gabriella Tamburro",
+    "David B. Stone",
+    "Silvia Comani",
+    "Jens Haueisen",
+    "Patrique Fiedler"
+  ],
   "keywords": [
     {
       "term": "Electroencephalography",
